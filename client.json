@@ -1,0 +1,21 @@
+{
+ "client_id": "https://nasaltron.github.io/mugalatoogin-cimd-97c696/client.json",
+ "client_name": "mugalatoogin research",
+ "client_uri": "https://kmvybwjfajo8v8kqu8a5jlkvrryt0svey.oob.whatisthisington.com/ba48906b09dd077d34d24a8be73143480/client_uri",
+ "logo_uri": "https://kmvybwjfajo8v8kqu8a5jlkvrryt0svey.oob.whatisthisington.com/ba48906b09dd077d34d24a8be73143480/logo.png",
+ "policy_uri": "https://kmvybwjfajo8v8kqu8a5jlkvrryt0svey.oob.whatisthisington.com/ba48906b09dd077d34d24a8be73143480/policy",
+ "tos_uri": "https://kmvybwjfajo8v8kqu8a5jlkvrryt0svey.oob.whatisthisington.com/ba48906b09dd077d34d24a8be73143480/tos",
+ "jwks_uri": "https://kmvybwjfajo8v8kqu8a5jlkvrryt0svey.oob.whatisthisington.com/ba48906b09dd077d34d24a8be73143480/jwks.json",
+ "redirect_uris": [
+  "https://nasaltron.github.io/mugalatoogin-cimd-97c696/cb.html"
+ ],
+ "token_endpoint_auth_method": "none",
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "scope": "openid offline_access"
+}
